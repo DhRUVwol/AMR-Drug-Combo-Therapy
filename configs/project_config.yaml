@@ -1,0 +1,47 @@
+# Project Configuration for AMR Drug Combo Therapy
+project_name: "AMR-Drug-Combo-Prediction"
+version: "1.0.0"
+
+paths:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  features_dir: "data/features"
+  models_dir: "models"
+  reports_dir: "reports"
+  scripts_dir: "scripts"
+  logs_dir: "logs"
+  configs_dir: "configs"
+
+species:
+  - name: "Escherichia coli"
+    slug: "ecoli"
+  - name: "Klebsiella pneumoniae"
+    slug: "kpneumoniae"
+  - name: "Pseudomonas aeruginosa"
+    slug: "paeruginosa"
+  - name: "Acinetobacter baumannii"
+    slug: "abaumannii"
+  - name: "Staphylococcus aureus"
+    slug: "saureus"
+
+audit:
+  manifest_csv: "data/processed/manifests/file_manifest.csv"
+  manifest_parquet: "data/processed/manifests/file_manifest.parquet"
+  audit_report_md: "data/processed/audit/raw_data_audit.md"
+  audit_report_json: "data/processed/audit/raw_data_audit.json"
+  duplicates_csv: "data/processed/audit/duplicate_files.csv"
+  suspicious_csv: "data/processed/audit/empty_or_suspicious_files.csv"
+  archive_validation_csv: "data/processed/audit/archive_validation.csv"
+  tabular_parse_csv: "data/processed/audit/tabular_parse_check.csv"
+  summary_csv: "data/processed/audit/source_inventory_summary.csv"
+
+sources:
+  - "acdb"
+  - "bvbrc"
+  - "ncbi_pathogen"
+  - "amrfinderplus"
+  - "card"
+  - "chembl"
+  - "drugcomb"
+  - "drugbank"

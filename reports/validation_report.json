@@ -1,0 +1,836 @@
+{
+  "timestamp": "2026-04-14T21:33:10.187052",
+  "checks": [
+    {
+      "target": "data/raw",
+      "check": "directory_exists",
+      "status": "PASS"
+    },
+    {
+      "target": "data/processed",
+      "check": "directory_exists",
+      "status": "PASS"
+    },
+    {
+      "target": "data/raw/acdb",
+      "check": "directory_exists",
+      "status": "PASS"
+    },
+    {
+      "target": "data/raw/card",
+      "check": "directory_exists",
+      "status": "PASS"
+    },
+    {
+      "target": "data/raw/ncbi_pathogen",
+      "check": "directory_exists",
+      "status": "PASS"
+    },
+    {
+      "target": "data/raw/amrfinderplus",
+      "check": "directory_exists",
+      "status": "PASS"
+    },
+    {
+      "target": "data/processed/indexes",
+      "check": "directory_exists",
+      "status": "PASS"
+    },
+    {
+      "target": "reports",
+      "check": "directory_exists",
+      "status": "PASS"
+    },
+    {
+      "target": "data/raw/acdb/Descriptors_all_drugs.xlsx",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 41211
+    },
+    {
+      "target": "data/raw/acdb/MACCSKeys_all_drugs.csv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 104155
+    },
+    {
+      "target": "data/raw/acdb/MorganFingerprint_all_drugs.csv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 1232089
+    },
+    {
+      "target": "data/raw/acdb/TPATF_all_drugs.csv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 1624879
+    },
+    {
+      "target": "data/raw/acdb/Targets.csv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 32166
+    },
+    {
+      "target": "data/raw/acdb/ecoli_phenotype_data_cell.xlsx",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 13120419
+    },
+    {
+      "target": "data/raw/acdb/Acinetobacter_baumannii.txt",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 3327920
+    },
+    {
+      "target": "data/raw/acdb/Escherichia_coli_K-12_MG1655.txt",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 2831314
+    },
+    {
+      "target": "data/raw/acdb/Klebsiella_pneumoniae.txt",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 4059066
+    },
+    {
+      "target": "data/raw/acdb/Pseudomonas_aeruginosa.txt",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5353562
+    },
+    {
+      "target": "data/raw/acdb/Staphylococcus_aureus.txt",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 1957222
+    },
+    {
+      "target": "data/raw/acdb/data_code.rar",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 34712
+    },
+    {
+      "target": "data/raw/acdb/edge_purity.rar",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 1200
+    },
+    {
+      "target": "data/processed/species/ecoli/562.8455.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 135126
+    },
+    {
+      "target": "data/processed/species/ecoli/562.8455.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6919
+    },
+    {
+      "target": "data/processed/species/ecoli/562.7167.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 279536
+    },
+    {
+      "target": "data/processed/species/ecoli/562.7167.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5813
+    },
+    {
+      "target": "data/processed/species/ecoli/562.24823.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5140
+    },
+    {
+      "target": "data/processed/species/ecoli/562.24823.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 3401
+    },
+    {
+      "target": "data/processed/species/ecoli/562.24183.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 7808
+    },
+    {
+      "target": "data/processed/species/ecoli/562.24183.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 3136
+    },
+    {
+      "target": "data/processed/species/ecoli/562.24201.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6387
+    },
+    {
+      "target": "data/processed/species/ecoli/562.24201.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 3557
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/2849972.5.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 48257
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/2849972.5.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5795
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/2849972.3.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 48228
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/2849972.3.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5904
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/1416011.16.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 44613
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/1416011.16.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5301
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/1416011.11.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 44591
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/1416011.11.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5842
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/2590872.3.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 42218
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/2590872.3.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6165
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.4613.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 125444
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.4613.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5241
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.4599.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 90699
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.4599.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 4897
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.1861.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 117897
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.1861.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6247
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.1780.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 246007
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.1780.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6281
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.1840.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 189600
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.1840.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6516
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.4441.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 10924
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.4441.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5214
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.4444.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 9181
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.4444.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 4833
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.4443.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 10198
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.4443.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 4960
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.28461.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 1290780
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.28461.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 8150
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.28459.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 1346003
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.28459.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 7835
+    },
+    {
+      "target": "data/processed/species/saureus/1296.899.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 2982558
+    },
+    {
+      "target": "data/processed/species/saureus/1296.899.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 7028
+    },
+    {
+      "target": "data/processed/species/saureus/1296.900.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 2980989
+    },
+    {
+      "target": "data/processed/species/saureus/1296.900.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 9216
+    },
+    {
+      "target": "data/processed/species/saureus/1296.902.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 2933749
+    },
+    {
+      "target": "data/processed/species/saureus/1296.902.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6594
+    },
+    {
+      "target": "data/processed/species/saureus/1296.903.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 2982532
+    },
+    {
+      "target": "data/processed/species/saureus/1296.903.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6381
+    },
+    {
+      "target": "data/processed/species/saureus/1296.901.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 2982652
+    },
+    {
+      "target": "data/processed/species/saureus/1296.901.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6395
+    },
+    {
+      "target": "data/raw/card/card_latest.tar.bz2",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 4620455
+    },
+    {
+      "target": "data/raw/amrfinderplus/version.txt",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 13
+    },
+    {
+      "target": "data/raw/ncbi_pathogen/kpneumoniae/metadata.tsv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 172908523
+    },
+    {
+      "target": "data/raw/ncbi_pathogen/kpneumoniae/AST.tsv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 172244160
+    },
+    {
+      "target": "data/raw/amrfinderplus/AMR.LIB",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 107278461
+    },
+    {
+      "target": "data/raw/amrfinderplus/ReferenceGeneCatalog.txt",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 2287050
+    },
+    {
+      "target": "data/raw/amrfinderplus/ReferenceGeneHierarchy.txt",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 1255955
+    },
+    {
+      "target": "data/raw/amrfinderplus/fam.tsv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 339599
+    },
+    {
+      "target": "data/raw/amrfinderplus/AMRProt.fa",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 4625877
+    },
+    {
+      "target": "data/raw/amrfinderplus/AMR_CDS.fa",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 10997877
+    },
+    {
+      "target": "data/raw/ncbi_pathogen/abaumannii/metadata.tsv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 53314717
+    },
+    {
+      "target": "data/raw/ncbi_pathogen/abaumannii/AST.tsv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 53074863
+    },
+    {
+      "target": "data/raw/drugcomb/summary_v_1_5.csv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 1421694989
+    },
+    {
+      "target": "data/raw/ncbi_pathogen/ecoli/metadata.tsv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 515588441
+    },
+    {
+      "target": "data/raw/ncbi_pathogen/ecoli/AST.tsv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 513701817
+    },
+    {
+      "target": "data/processed/species/ecoli/562.8455.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 135126
+    },
+    {
+      "target": "data/processed/species/ecoli/562.7167.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 279536
+    },
+    {
+      "target": "data/processed/species/ecoli/562.24823.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5140
+    },
+    {
+      "target": "data/processed/species/ecoli/562.24183.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 7808
+    },
+    {
+      "target": "data/processed/species/ecoli/562.24201.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6387
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/2849972.5.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 48257
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/2849972.3.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 48228
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/1416011.16.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 44613
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/1416011.11.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 44591
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/2590872.3.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 42218
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.4613.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 125444
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.4599.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 90699
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.1861.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 117897
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.1780.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 246007
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.1840.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 189600
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.4441.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 10924
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.4444.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 9181
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.4443.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 10198
+    },
+    {
+      "target": "data/processed/species/ecoli/562.8455.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6919
+    },
+    {
+      "target": "data/processed/species/ecoli/562.7167.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5813
+    },
+    {
+      "target": "data/processed/species/ecoli/562.24823.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 3401
+    },
+    {
+      "target": "data/processed/species/ecoli/562.24183.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 3136
+    },
+    {
+      "target": "data/processed/species/ecoli/562.24201.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 3557
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/2849972.5.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5795
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/2849972.3.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5904
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/1416011.16.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5301
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/1416011.11.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5842
+    },
+    {
+      "target": "data/processed/species/kpneumoniae/2590872.3.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6165
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.4613.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5241
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.4599.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 4897
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.1861.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6247
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.1780.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6281
+    },
+    {
+      "target": "data/processed/species/paeruginosa/287.1840.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6516
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.4441.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 5214
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.4444.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 4833
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.4443.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 4960
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.28461.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 8150
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.28461.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 1290780
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.28459.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 1346003
+    },
+    {
+      "target": "data/processed/species/saureus/1296.899.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 2982558
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.28459.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 1346003
+    },
+    {
+      "target": "data/processed/species/saureus/1296.900.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 2980989
+    },
+    {
+      "target": "data/processed/species/abaumannii/470.28459.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 7835
+    },
+    {
+      "target": "data/processed/species/saureus/1296.899.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 7028
+    },
+    {
+      "target": "data/processed/species/saureus/1296.900.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 9216
+    },
+    {
+      "target": "data/processed/species/saureus/1296.902.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6594
+    },
+    {
+      "target": "data/processed/species/saureus/1296.902.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 2933749
+    },
+    {
+      "target": "data/raw/ncbi_pathogen/saureus/metadata.tsv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 153731684
+    },
+    {
+      "target": "data/processed/species/saureus/1296.903.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 2982532
+    },
+    {
+      "target": "data/processed/species/saureus/1296.903.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6381
+    },
+    {
+      "target": "data/processed/species/saureus/1296.901.features.tab",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 6395
+    },
+    {
+      "target": "data/processed/species/saureus/1296.901.fna",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 2982652
+    },
+    {
+      "target": "data/raw/ncbi_pathogen/saureus/AST.tsv",
+      "check": "file_non_empty",
+      "status": "PASS",
+      "size_bytes": 153471653
+    },
+    {
+      "target": "data/raw/card/card_latest.tar.bz2",
+      "check": "archive_valid",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "project_name": "AMR Drug Combo Data Lake",
+  "base_data_dir": "data",
+  "raw_dir": "data/raw",
+  "processed_dir": "data/processed",
+  "scripts_dir": "scripts",
+  "reports_dir": "reports",
+  "sources": {
+    "acdb": {
+      "base_url": "http://www.acdb.plus/files/",
+      "files": [
+        "Descriptors_all_drugs.xlsx",
+        "MACCSKeys_all_drugs.csv",
+        "MorganFingerprint_all_drugs.csv",
+        "TPATF_all_drugs.csv",
+        "Targets.csv",
+        "ecoli_phenotype_data_cell.xlsx",
+        "Acinetobacter_baumannii.txt",
+        "Escherichia_coli_K-12_MG1655.txt",
+        "Klebsiella_pneumoniae.txt",
+        "Pseudomonas_aeruginosa.txt",
+        "Staphylococcus_aureus.txt",
+        "data_code.rar",
+        "edge_purity.rar"
+      ]
+    },
+    "bvbrc": {
+      "base_url": "https://www.bv-brc.org/api/",
+      "ftp_url": "ftps://ftp.bv-brc.org",
+      "species": [
+        "Escherichia coli",
+        "Klebsiella pneumoniae",
+        "Pseudomonas aeruginosa",
+        "Acinetobacter baumannii",
+        "Staphylococcus aureus"
+      ]
+    },
+    "ncbi_pathogen": {
+      "base_url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Results/"
+    },
+    "card": {
+      "download_url": "https://card.mcmaster.ca/latest/data"
+    },
+    "chembl": {
+      "ftp_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/latest/"
+    },
+    "drugcomb": {
+      "base_url": "https://drugcomb.org/",
+      "api_url": "https://drugcomb.fimm.fi/api/v1.0/"
+    }
+  }
+}

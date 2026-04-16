@@ -1,0 +1,9 @@
+data/
+*.zip
+logs/
+__pycache__/
+*.fna
+*.tab
+.DS_Store
+.gemini/
+.env

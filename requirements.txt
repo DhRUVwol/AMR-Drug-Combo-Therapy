@@ -1,0 +1,10 @@
+pandas
+pyarrow
+pyyaml
+requests
+tqdm
+fsspec
+hashlib
+tarfile
+zipfile
+bz2
